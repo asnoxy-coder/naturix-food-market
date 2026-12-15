@@ -1,0 +1,751 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Browse the Naturix selection of fruit, vegetables and pantry staples."
+    />
+    <meta name="theme-color" content="#f7f6f2" />
+    <title>Naturix — Fresh Food Market</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="preload"
+      as="image"
+      href="images/hero-sm.jpg"
+      media="(max-width: 767px)"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="images/hero.jpg"
+      media="(min-width: 768px)"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Roboto:wght@300;400;500;700&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <defs>
+        <clipPath id="center-notch" clipPathUnits="objectBoundingBox">
+          <path d="M 0,0 L 1,0 L 1,1 L 0.55,1 Q 0.5,0.9 0.45,1 L 0,1 Z" />
+        </clipPath>
+      </defs>
+    </svg>
+
+    <header class="hero" id="home">
+      <div class="container hero-container">
+        <div class="header_inner">
+          <a class="logo" href="#home" aria-label="Naturix home">
+            <img src="images/Path.png" alt="" width="23" height="37" />
+            <span class="brand-name">Naturix</span>
+          </a>
+
+          <nav class="header_menu" id="site-nav" aria-label="Main navigation">
+            <ul class="selection">
+              <li class="active"><a href="#home" aria-current="page">HOME</a></li>
+              <li><a href="#about">OUR STORY</a></li>
+              <li><a href="#shop">SHOP</a></li>
+              <li><a href="#blog">JOURNAL</a></li>
+              <li><a href="#newsletter">NEWSLETTER</a></li>
+            </ul>
+          </nav>
+
+          <div class="header_actions">
+            <button class="cart" type="button" aria-label="Cart, 0 items, $0.00" id="cart-link" aria-haspopup="dialog" aria-controls="cart-dialog">
+              <span class="cart_icon">
+                <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+                <span class="cart_count" id="cart-count">0</span>
+              </span>
+              <span class="cart_total" id="cart-total">$0.00</span>
+            </button>
+            <i class="fa-solid fa-bars-staggered menu-deco" aria-hidden="true"></i>
+            <button
+              class="nav-toggle"
+              type="button"
+              aria-label="Open menu"
+              aria-expanded="false"
+              aria-controls="site-nav"
+            >
+              <i class="fa-solid fa-bars-staggered" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-body">
+            <h1>Good food, <span>simply chosen</span></h1>
+            <p>FRUIT, VEGETABLES AND PANTRY FAVOURITES</p>
+            <a class="btn-header" href="#shop">Explore the selection</a>
+        </div>
+      </div>
+
+    </header>
+
+    <main id="main-content">
+      <p class="visually-hidden" id="interaction-status" role="status" aria-live="polite"></p>
+      <!-- 1. Categories + products -->
+      <section class="section-products">
+        <div class="container">
+          <h2 class="visually-hidden">Featured produce</h2>
+          <div class="button-menu" role="group" aria-label="Filter featured produce">
+            <div class="line-btn">
+              <button type="button" data-filter="fruit" aria-pressed="false">Fresh <span>fruit</span></button>
+              <button type="button" data-filter="vegetable" class="is-green" aria-pressed="true">
+                Fresh <span>vegetables</span>
+              </button>
+            </div>
+            <div class="center_image">
+              <img
+                src="images/1Composite Path.png"
+                alt="Fresh produce"
+                width="280"
+                height="195"
+              />
+            </div>
+            <div class="line-btn">
+              <button type="button" data-filter="sale" aria-pressed="false">On <span>offer</span></button>
+              <button type="button" data-filter="all" aria-pressed="false">View <span>all</span></button>
+            </div>
+          </div>
+
+          <div class="product-grid product-grid--six" data-page-size="3">
+            <article class="product_item" data-category="vegetable" data-price="50">
+              <div class="shade">
+                <button type="button" data-action="cart" aria-label="Add baby corn to cart"><i class="fa-solid fa-basket-shopping" aria-hidden="true"></i></button>
+                <button type="button" data-action="wishlist" aria-label="Add baby corn to wishlist" aria-pressed="false"><i class="fa-solid fa-heart" aria-hidden="true"></i></button>
+                <button type="button" data-action="quick-view" aria-label="Quick view: baby corn"><i class="fa-solid fa-up-right-and-down-left-from-center" aria-hidden="true"></i></button>
+              </div>
+              <img src="images/Bitmap1.png" alt="Baby corn" width="270" height="214" />
+              <div class="product_text_block">
+                <h3>fresh <span>baby corn</span></h3>
+                <p>$50.00</p>
+              </div>
+            </article>
+            <article class="product_item" data-category="vegetable" data-price="50">
+              <div class="shade">
+                <button type="button" data-action="cart" aria-label="Add tomato to cart"><i class="fa-solid fa-basket-shopping" aria-hidden="true"></i></button>
+                <button type="button" data-action="wishlist" aria-label="Add tomato to wishlist" aria-pressed="false"><i class="fa-solid fa-heart" aria-hidden="true"></i></button>
+                <button type="button" data-action="quick-view" aria-label="Quick view: tomato"><i class="fa-solid fa-up-right-and-down-left-from-center" aria-hidden="true"></i></button>
+              </div>
+              <img src="images/Bitmap2.png" alt="Tomato" width="170" height="192" />
+              <div class="product_text_block">
+                <h3>fresh <span>tomato</span></h3>
+                <p>$50.00</p>
+              </div>
+            </article>
+            <article class="product_item" data-category="fruit,sale" data-price="50">
+              <div class="shade">
+                <button type="button" data-action="cart" aria-label="Add cherries to cart"><i class="fa-solid fa-basket-shopping" aria-hidden="true"></i></button>
+                <button type="button" data-action="wishlist" aria-label="Add cherries to wishlist" aria-pressed="false"><i class="fa-solid fa-heart" aria-hidden="true"></i></button>
+                <button type="button" data-action="quick-view" aria-label="Quick view: cherries"><i class="fa-solid fa-up-right-and-down-left-from-center" aria-hidden="true"></i></button>
+              </div>
+              <img src="images/Bitmap3.png" alt="Cherries" width="199" height="184" />
+              <div class="product_text_block">
+                <h3>fresh <span>cherries</span></h3>
+                <p>$50.00 <del>$65.00</del></p>
+              </div>
+            </article>
+            <article class="product_item" data-category="vegetable,sale" data-price="50">
+              <div class="shade">
+                <button type="button" data-action="cart" aria-label="Add asparagus to cart"><i class="fa-solid fa-basket-shopping" aria-hidden="true"></i></button>
+                <button type="button" data-action="wishlist" aria-label="Add asparagus to wishlist" aria-pressed="false"><i class="fa-solid fa-heart" aria-hidden="true"></i></button>
+                <button type="button" data-action="quick-view" aria-label="Quick view: asparagus"><i class="fa-solid fa-up-right-and-down-left-from-center" aria-hidden="true"></i></button>
+              </div>
+              <img src="images/Bitmap4.png" alt="Asparagus" width="198" height="260" />
+              <div class="product_text_block">
+                <h3>fresh <span>asparagus</span></h3>
+                <p>$50.00 <del>$65.00</del></p>
+              </div>
+            </article>
+            <article class="product_item" data-category="fruit,sale" data-price="50">
+              <div class="shade">
+                <button type="button" data-action="cart" aria-label="Add pineapple to cart"><i class="fa-solid fa-basket-shopping" aria-hidden="true"></i></button>
+                <button type="button" data-action="wishlist" aria-label="Add pineapple to wishlist" aria-pressed="false"><i class="fa-solid fa-heart" aria-hidden="true"></i></button>
+                <button type="button" data-action="quick-view" aria-label="Quick view: pineapple"><i class="fa-solid fa-up-right-and-down-left-from-center" aria-hidden="true"></i></button>
+              </div>
+              <img src="images/Bitmap5.png" alt="Pineapple" width="100" height="280" />
+              <div class="product_text_block">
+                <h3>fresh <span>pineapple</span></h3>
+                <p>$50.00 <del>$65.00</del></p>
+              </div>
+            </article>
+            <article class="product_item" data-category="vegetable,sale" data-price="50">
+              <div class="shade">
+                <button type="button" data-action="cart" aria-label="Add onion to cart"><i class="fa-solid fa-basket-shopping" aria-hidden="true"></i></button>
+                <button type="button" data-action="wishlist" aria-label="Add onion to wishlist" aria-pressed="false"><i class="fa-solid fa-heart" aria-hidden="true"></i></button>
+                <button type="button" data-action="quick-view" aria-label="Quick view: onion"><i class="fa-solid fa-up-right-and-down-left-from-center" aria-hidden="true"></i></button>
+              </div>
+              <img src="images/Bitmap6.png" alt="Onion" width="251" height="219" />
+              <div class="product_text_block">
+                <h3>fresh <span>onion</span></h3>
+                <p>$50.00 <del>$65.00</del></p>
+              </div>
+            </article>
+          </div>
+          <p class="product-empty" role="status" hidden>No featured items match this filter.</p>
+          <nav class="pagination" aria-label="Featured produce pages"></nav>
+        </div>
+      </section>
+
+      <!-- 2. About -->
+      <section class="two-section" id="about">
+        <img
+          src="images/Bitmap7-removebg-preview.png"
+          alt=""
+          class="leaf leaf--left"
+          width="164"
+          height="240"
+          loading="lazy"
+        />
+        <img
+          src="images/Bitmap8-removebg-preview.png"
+          alt=""
+          class="leaf leaf--right"
+          width="144"
+          height="188"
+          loading="lazy"
+        />
+        <div class="container">
+          <div class="title-food">
+            <img src="images/Path.png" alt="" class="list-logo" width="23" height="37" loading="lazy" />
+            <h2>
+              good food for <strong>everyday tables</strong>
+              <span class="eyebrow">A LITTLE ABOUT NATURIX</span>
+            </h2>
+          </div>
+          <p class="text-inner">
+            Naturix brings together fruit, vegetables and pantry staples for
+            everyday meals. Browse the selection, find an idea for your next
+            recipe and build a basket that suits your table.
+          </p>
+
+          <div class="card-info-more">
+            <div class="card card-position-1">
+              <img src="images/Bitmapw1-removebg-preview.png" alt="" width="151" height="135" loading="lazy" />
+              <h3>bright <span>fruit</span></h3>
+              <p>Fresh flavours for breakfast, snacks and everything in between.</p>
+              <a href="#shop" class="btn-card">BROWSE FRUIT</a>
+            </div>
+            <div class="card card-position-2">
+              <img src="images/Bitmapw2-removebg-preview.png" alt="" width="150" height="129" loading="lazy" />
+              <h3>everyday <span>vegetables</span></h3>
+              <p>Simple ingredients to bring colour to your everyday cooking.</p>
+              <a href="#shop" class="btn-card">SHOP VEGETABLES</a>
+            </div>
+            <div class="card card-position-3">
+              <img src="images/Bitmapw3-removebg-preview.png" alt="" width="150" height="150" loading="lazy" />
+              <h3>useful <span>pantry picks</span></h3>
+              <p>Keep a few versatile staples ready for your next meal.</p>
+              <a href="#shop" class="btn-card">SEE PANTRY PICKS</a>
+            </div>
+            <div class="card card-position-4">
+              <img src="images/Bitmapw4-removebg-preview.png" alt="" width="149" height="145" loading="lazy" />
+              <h3>recipe <span>inspiration</span></h3>
+              <p>Explore the range and find something new to try this week.</p>
+              <a href="#blog" class="btn-card">GET INSPIRED</a>
+            </div>
+          </div>
+
+          <div class="foto-fruits">
+            <img
+              src="images/aaea443a-f145-40f2-baae-9f1c6d9fdeac-removebg-preview.png"
+              alt="Fresh citrus fruits"
+              class="foto-fixed"
+              width="674"
+              height="370"
+              loading="lazy"
+            />
+            <img
+              src="images/Composite Path1.png"
+              alt=""
+              class="composite"
+              width="149"
+              height="149"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Categories info -->
+      <section class="section-three">
+        <div class="container">
+          <div class="cards-with-text">
+            <div class="little-cards">
+              <a class="little-card" href="#shop">
+                <img src="images/Bitmapw-removebg-preview.png" alt="" class="bitmapw" width="144" height="135" loading="lazy" />
+                <p class="little-card-title">fresh <strong>fruit</strong><span>Browse selection</span></p>
+              </a>
+              <a class="little-card" href="#shop">
+                <img src="images/Bitmapw1-removebg-preview.png" alt="" class="bitmapw" width="151" height="135" loading="lazy" />
+                <p class="little-card-title">fresh <strong>vegetables</strong><span>Browse selection</span></p>
+              </a>
+              <a class="little-card" href="#shop">
+                <img src="images/Bitmapw2-removebg-preview.png" alt="" class="bitmapw" width="150" height="129" loading="lazy" />
+                <p class="little-card-title">pantry <strong>staples</strong><span>Browse selection</span></p>
+              </a>
+            </div>
+            <div class="info-about-cards">
+              <p class="top-text-three">PICKED FOR EVERYDAY COOKING</p>
+              <h2>Good food, <strong>made simple</strong></h2>
+              <p>
+                Start with familiar favourites or try something different.
+                Naturix makes it easy to browse the ingredients that bring a
+                little more colour to the table.
+              </p>
+            </div>
+          </div>
+
+          <div class="cards-with-text reverse">
+            <div class="little-cards">
+              <a class="little-card" href="#shop">
+                <img src="images/Bitmapw-removebg-preview.png" alt="" class="bitmapw" width="144" height="135" loading="lazy" />
+                <p class="little-card-title">fruit for <strong>snacking</strong><span>Browse selection</span></p>
+              </a>
+              <a class="little-card" href="#shop">
+                <img src="images/Bitmapw1-removebg-preview.png" alt="" class="bitmapw" width="151" height="135" loading="lazy" />
+                <p class="little-card-title">vegetables for <strong>cooking</strong><span>Browse selection</span></p>
+              </a>
+              <a class="little-card" href="#shop">
+                <img src="images/Bitmapw2-removebg-preview.png" alt="" class="bitmapw" width="150" height="129" loading="lazy" />
+                <p class="little-card-title">pantry <strong>favourites</strong><span>Browse selection</span></p>
+              </a>
+            </div>
+            <div class="info-about-cards">
+              <p class="top-text-three">A LITTLE INSPIRATION</p>
+              <h2>Make room for <strong>something fresh</strong></h2>
+              <p>
+                Browse by category, gather a few ingredients and let the next
+                meal take shape around what you love.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Fresh produce -->
+      <section class="section-goods" id="shop">
+        <div class="container">
+          <p class="little-title-sec-four">A FEW EVERYDAY FAVOURITES</p>
+
+          <div class="big-title-sec-four">
+            <img src="images/Path.png" alt="" class="img-path" width="23" height="37" loading="lazy" />
+            <h2>Naturix <strong>fresh selection</strong></h2>
+          </div>
+
+          <ul class="menu" aria-label="Filter the catalogue">
+            <li><button type="button" data-filter="all" class="active" aria-pressed="true">All <strong>produce</strong></button></li>
+            <li><button type="button" data-filter="vegetable" aria-pressed="false">Fresh <strong>vegetables</strong></button></li>
+            <li><button type="button" data-filter="fruit" aria-pressed="false">Fresh <strong>fruit</strong></button></li>
+            <li><button type="button" data-filter="sale" aria-pressed="false">On <strong>offer</strong></button></li>
+          </ul>
+
+          <div class="product-grid product-grid--four" data-page-size="4">
+            <article class="product_item" data-category="fruit,sale" data-price="50">
+              <div class="shade">
+                <button type="button" aria-label="Add to cart"><i class="fa-solid fa-basket-shopping"></i></button>
+                <button type="button" aria-label="Add to wishlist"><i class="fa-solid fa-heart"></i></button>
+                <button type="button" aria-label="Quick view"><i class="fa-solid fa-up-right-and-down-left-from-center"></i></button>
+              </div>
+              <img src="images/Bitmap3.png" alt="Cherries" width="199" height="184" loading="lazy" />
+              <div class="product_text_block">
+                <h3>fresh <span>cherries</span></h3>
+                <p>$50.00 <del>$65.00</del></p>
+              </div>
+            </article>
+            <article class="product_item" data-category="vegetable,sale" data-price="50">
+              <div class="shade">
+                <button type="button" aria-label="Add to cart"><i class="fa-solid fa-basket-shopping"></i></button>
+                <button type="button" aria-label="Add to wishlist"><i class="fa-solid fa-heart"></i></button>
+                <button type="button" aria-label="Quick view"><i class="fa-solid fa-up-right-and-down-left-from-center"></i></button>
+              </div>
+              <img src="images/Bitmap4.png" alt="Asparagus" width="198" height="260" loading="lazy" />
+              <div class="product_text_block">
+                <h3>fresh <span>asparagus</span></h3>
+                <p>$50.00 <del>$65.00</del></p>
+              </div>
+            </article>
+            <article class="product_item" data-category="fruit,sale" data-price="50">
+              <div class="shade">
+                <button type="button" aria-label="Add to cart"><i class="fa-solid fa-basket-shopping"></i></button>
+                <button type="button" aria-label="Add to wishlist"><i class="fa-solid fa-heart"></i></button>
+                <button type="button" aria-label="Quick view"><i class="fa-solid fa-up-right-and-down-left-from-center"></i></button>
+              </div>
+              <img src="images/Bitmap5.png" alt="Pineapple" width="100" height="280" loading="lazy" />
+              <div class="product_text_block">
+                <h3>fresh <span>pineapple</span></h3>
+                <p>$50.00 <del>$65.00</del></p>
+              </div>
+            </article>
+            <article class="product_item" data-category="vegetable,sale" data-price="50">
+              <div class="shade">
+                <button type="button" aria-label="Add to cart"><i class="fa-solid fa-basket-shopping"></i></button>
+                <button type="button" aria-label="Add to wishlist"><i class="fa-solid fa-heart"></i></button>
+                <button type="button" aria-label="Quick view"><i class="fa-solid fa-up-right-and-down-left-from-center"></i></button>
+              </div>
+              <img src="images/Bitmap6.png" alt="Onion" width="251" height="219" loading="lazy" />
+              <div class="product_text_block">
+                <h3>fresh <span>onion</span></h3>
+                <p>$50.00 <del>$65.00</del></p>
+              </div>
+            </article>
+          </div>
+          <p class="product-empty" role="status" hidden>No items match this filter.</p>
+          <nav class="pagination" aria-label="Catalogue pages"></nav>
+        </div>
+      </section>
+
+      <!-- 5. Featured picks -->
+      <div class="four-section-wrapper">
+        <img
+          src="images/Bitmap13-removebg-preview.png"
+          alt=""
+          class="bitMap13"
+          width="171"
+          height="275"
+          loading="lazy"
+        />
+        <img
+          src="images/Bitmap14-removebg-preview.png"
+          alt=""
+          class="bitMap14"
+          width="327"
+          height="345"
+          loading="lazy"
+        />
+        <section class="four-section">
+          <div class="container">
+            <div class="naturix-title">
+              <h2>
+                <span class="eyebrow-text">A FEW THINGS TO TRY</span>
+                <span class="deal-title">Good food <strong>starts here</strong></span>
+              </h2>
+              <div class="img-wrapper">
+                <img src="images/Bitmap12-removebg-preview.png" alt="Fresh fruit" width="200" height="128" loading="lazy" />
+              </div>
+              <p>Explore a few familiar favourites and find something for your next meal.</p>
+            </div>
+
+            <div class="card-sale-block">
+              <article class="card-sale" data-price="50">
+                <div class="card-shade">
+                  <button type="button" data-action="wishlist" aria-label="Add berries to wishlist" aria-pressed="false"><i class="fa-solid fa-heart" aria-hidden="true"></i></button>
+                  <button type="button" data-action="cart" aria-label="Add berries to cart"><i class="fa-solid fa-basket-shopping" aria-hidden="true"></i></button>
+                  <button type="button" data-action="quick-view" aria-label="Quick view: berries"><i class="fa-solid fa-up-right-and-down-left-from-center" aria-hidden="true"></i></button>
+                </div>
+                <div class="card-content">
+                  <p class="card-eyebrow">FRUIT PICKS</p>
+                  <h3>bright <strong>berries</strong></h3>
+                  <p class="content-text">A colourful addition to breakfast, snacks or dessert.</p>
+                  <p class="sale">$50.00</p>
+                </div>
+                <div class="card-image" aria-hidden="true"></div>
+              </article>
+
+              <article class="card-sale" data-price="50">
+                <div class="card-shade">
+                  <button type="button" data-action="wishlist" aria-label="Add pineapple to wishlist" aria-pressed="false"><i class="fa-solid fa-heart" aria-hidden="true"></i></button>
+                  <button type="button" data-action="cart" aria-label="Add pineapple to cart"><i class="fa-solid fa-basket-shopping" aria-hidden="true"></i></button>
+                  <button type="button" data-action="quick-view" aria-label="Quick view: pineapple"><i class="fa-solid fa-up-right-and-down-left-from-center" aria-hidden="true"></i></button>
+                </div>
+                <div class="card-content">
+                  <p class="card-eyebrow">FRUIT PICKS</p>
+                  <h3>golden <strong>pineapple</strong></h3>
+                  <p class="content-text">A bright, tangy choice for fruit salads and snacks.</p>
+                  <p class="sale">$50.00</p>
+                </div>
+                <div class="card-image" aria-hidden="true"></div>
+              </article>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- 6. Taste of real food -->
+      <section class="section-five">
+        <div class="container">
+          <h2 class="visually-hidden">More produce to explore</h2>
+          <img src="images/Bitmap.png" alt="Fresh food" class="bitmap" width="160" height="107" loading="lazy" />
+          <div class="title-section-five">
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+            <p>a taste of <strong>real food</strong></p>
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+          </div>
+
+          <div class="text-selection-five">
+            <div class="column">
+              <div class="title-with-button">
+                <h3>
+                  <span class="eyebrow-text">FRUIT AND VEGETABLES</span>
+                  <span class="column-title">Everyday <strong>favourites</strong></span>
+                </h3>
+              </div>
+              <div class="info-product">
+                <div class="block-product"></div>
+                <div class="text-product">
+                  <p>fresh <strong>blackberry</strong></p>
+                  <span class="price">$50.00</span>
+                </div>
+              </div>
+              <div class="info-product">
+                <div class="block-product"></div>
+                <div class="text-product">
+                  <p>fresh <strong>peach</strong></p>
+                  <span class="price">$50.00</span>
+                </div>
+              </div>
+              <div class="info-product">
+                <div class="block-product"></div>
+                <div class="text-product">
+                  <p>fresh <strong>berries</strong></p>
+                  <span class="price">$50.00</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="column">
+              <div class="title-with-button">
+                <h3>
+                  <span class="eyebrow-text">A LITTLE OF BOTH</span>
+                  <span class="column-title">Produce <strong>picks</strong></span>
+                </h3>
+              </div>
+              <div class="info-product">
+                <div class="block-product"></div>
+                <div class="text-product">
+                  <p>fresh <strong>strawberry</strong></p>
+                  <span class="price">$50.00</span>
+                </div>
+              </div>
+              <div class="info-product">
+                <div class="block-product"></div>
+                <div class="text-product">
+                  <p>fresh <strong>mushroom</strong></p>
+                  <span class="price">$50.00</span>
+                </div>
+              </div>
+              <div class="info-product">
+                <div class="block-product"></div>
+                <div class="text-product">
+                  <p>fresh <strong>apple</strong></p>
+                  <span class="price">$50.00</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="column">
+              <div class="title-with-button">
+                <h3>
+                  <span class="eyebrow-text">MORE TO EXPLORE</span>
+                  <span class="column-title">Everyday <strong>produce</strong></span>
+                </h3>
+              </div>
+              <div class="info-product">
+                <div class="block-product"></div>
+                <div class="text-product">
+                  <p>fresh <strong>grapes</strong></p>
+                  <span class="price">$50.00</span>
+                </div>
+              </div>
+              <div class="info-product">
+                <div class="block-product"></div>
+                <div class="text-product">
+                  <p>fresh <strong>blackberry</strong></p>
+                  <span class="price">$50.00</span>
+                </div>
+              </div>
+              <div class="info-product">
+                <div class="block-product"></div>
+                <div class="text-product">
+                  <p>fresh <strong>beans</strong></p>
+                  <span class="price">$50.00</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="fruits-cards">
+            <div class="cardOne banner">
+              <img src="images/1-removebg-preview.png" alt="" class="banner-twig" width="217" height="110" loading="lazy" />
+              <img src="images/2-removebg-preview.png" alt="" class="banner-img" width="271" height="289" loading="lazy" />
+              <p class="banner-caption">A SAVOURY PICK: <strong>GREEN OLIVE</strong></p>
+              <div class="none-block">
+                <p class="script">Vegetable</p>
+                <h3>GREEN <strong>OLIVE</strong> <span>A PANTRY FAVOURITE</span></h3>
+              </div>
+              <a href="#shop" class="banner-btn">BROWSE PRODUCE <span>&rarr;</span></a>
+            </div>
+            <div class="cardTwo banner">
+              <img src="images/3-removebg-preview.png" alt="" class="banner-img" width="345" height="276" loading="lazy" />
+              <p class="banner-caption">FRESH SUMMER <strong>FRUITS</strong></p>
+              <div class="none-block">
+                <p class="script">Fruits</p>
+                <h3>FRUIT FOR <strong>EVERYDAY</strong> <span>FIND A NEW FAVOURITE</span></h3>
+              </div>
+              <a href="#shop" class="banner-btn">BROWSE PRODUCE <span>&rarr;</span></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Newsletter -->
+      <section class="section-six" id="newsletter">
+        <div class="newsletter-band">
+          <div class="container">
+            <form class="section-six-comment" id="newsletter-form">
+              <h2>
+                <span class="eyebrow-text">A NOTE FROM NATURIX</span>
+                <span class="newsletter-title">Fresh ideas, <strong>occasionally</strong></span>
+              </h2>
+              <div class="button-wh-input">
+                <label class="visually-hidden" for="newsletter-email">Email address</label>
+                <input id="newsletter-email" name="email" type="email" autocomplete="email" placeholder="Your email address" required />
+                <button type="submit">Join the list <span aria-hidden="true">&rarr;</span></button>
+              </div>
+            </form>
+            <p class="newsletter-status" id="newsletter-status" role="status" aria-live="polite"></p>
+          </div>
+          <img src="images/4-removebg-preview.png" alt="" class="fotoBACK1" width="281" height="280" loading="lazy" />
+          <img src="images/5-removebg-preview.png" alt="" class="fotoBACK2" width="335" height="250" loading="lazy" />
+        </div>
+
+      </section>
+
+      <!-- 8. Blog -->
+      <section class="last-section" id="blog">
+        <div class="container">
+          <div class="last-title">
+            <h2>
+              <span class="eyebrow-text">FROM THE NATURIX JOURNAL</span>
+              <span class="blog-title">Ideas for <strong>everyday meals</strong></span>
+            </h2>
+          </div>
+          <div class="two-cards">
+            <article class="display-card">
+              <div class="block-news" aria-hidden="true"></div>
+              <div class="block_text">
+                <p class="little-data">IN THE KITCHEN</p>
+                <h3 class="best-text-card">A simple guide to <span>building a produce bowl</span></h3>
+                <p class="last-lorem">Mix crisp vegetables, a filling base and a dressing you love for an easy lunch.</p>
+                <p class="link-more"><a href="#shop">BROWSE INGREDIENTS &rarr;</a></p>
+              </div>
+            </article>
+            <article class="display-card">
+              <div class="block-news" aria-hidden="true"></div>
+              <div class="block_text">
+                <p class="little-data">A LITTLE INSPIRATION</p>
+                <h3 class="best-text-card">Make weeknight cooking <span>feel less routine</span></h3>
+                <p class="last-lorem">Choose one ingredient you enjoy and let it lead the plan for your next meal.</p>
+                <p class="link-more"><a href="#shop">EXPLORE THE SELECTION &rarr;</a></p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="footer">
+      <div class="container">
+        <h2 class="visually-hidden">More Naturix information</h2>
+        <div class="footer-etc">
+          <div class="columOne">
+            <a class="logo logo-footer-before" href="#home" aria-label="Naturix home">
+              <img src="images/Path.png" alt="" width="23" height="37" loading="lazy" />
+              <span class="brand-name">Naturix</span>
+            </a>
+            <p class="text-columOne">
+              A simple place to explore fruit, vegetables and pantry favourites.
+            </p>
+          </div>
+
+          <div class="columTwoThree">
+            <div class="position-title"><h3>Explore <strong>Naturix</strong></h3></div>
+            <ul class="colums-info">
+              <li><a href="#about"><i class="fa-regular fa-circle-right" aria-hidden="true"></i> our story</a></li>
+              <li><a href="#shop"><i class="fa-regular fa-circle-right" aria-hidden="true"></i> shop produce</a></li>
+              <li><a href="#blog"><i class="fa-regular fa-circle-right" aria-hidden="true"></i> kitchen journal</a></li>
+              <li><a href="#newsletter"><i class="fa-regular fa-circle-right" aria-hidden="true"></i> newsletter</a></li>
+              <li><a href="#home"><i class="fa-regular fa-circle-right" aria-hidden="true"></i> back to top</a></li>
+            </ul>
+          </div>
+
+          <div class="columTwoThree">
+            <div class="position-title"><h3>Find your <strong>favourites</strong></h3></div>
+            <ul class="colums-info">
+              <li><a href="#shop"><i class="fa-regular fa-circle-right" aria-hidden="true"></i> fruit</a></li>
+              <li><a href="#shop"><i class="fa-regular fa-circle-right" aria-hidden="true"></i> vegetables</a></li>
+              <li><a href="#shop"><i class="fa-regular fa-circle-right" aria-hidden="true"></i> pantry staples</a></li>
+              <li><a href="#shop"><i class="fa-regular fa-circle-right" aria-hidden="true"></i> featured picks</a></li>
+              <li><a href="#newsletter"><i class="fa-regular fa-circle-right" aria-hidden="true"></i> newsletter signup</a></li>
+            </ul>
+          </div>
+
+          <div class="insta-foto">
+            <div class="position-title"><h3>Naturix <strong>gallery</strong></h3></div>
+            <div class="insta-grid-foto">
+              <img src="images/11.png" alt="" width="80" height="80" loading="lazy" />
+              <img src="images/12.png" alt="" width="80" height="80" loading="lazy" />
+              <img src="images/13.png" alt="" width="80" height="80" loading="lazy" />
+              <img src="images/14.png" alt="" width="80" height="80" loading="lazy" />
+              <img src="images/15.png" alt="" width="80" height="80" loading="lazy" />
+              <img src="images/16.png" alt="" width="80" height="80" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <div class="container privacy">
+      <a class="to-top" href="#home" aria-label="Back to top"><i class="fa-regular fa-circle-up" aria-hidden="true"></i></a>
+      <div class="copyAll">
+        <p>&copy; 2026 Naturix concept. Portfolio demo — checkout and subscription are not connected.</p>
+        <ul class="last-list">
+          <li><a href="#newsletter">newsletter</a></li>
+          <li><a href="#shop">catalogue</a></li>
+          <li><a href="#about">about</a></li>
+          <li><a href="#home">top</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <dialog class="product-dialog" id="product-dialog" aria-labelledby="dialog-title">
+      <button class="dialog-close" type="button" aria-label="Close product details" data-close-dialog>&times;</button>
+      <img class="dialog-image" id="dialog-image" alt="" hidden />
+      <div>
+        <p class="eyebrow-text">PRODUCT DETAILS</p>
+        <h2 id="dialog-title"></h2>
+        <p id="dialog-description"></p>
+        <p class="dialog-price" id="dialog-price"></p>
+      </div>
+    </dialog>
+    <dialog class="cart-dialog" id="cart-dialog" aria-labelledby="cart-dialog-title">
+      <button class="dialog-close" type="button" aria-label="Close cart" data-close-dialog>&times;</button>
+      <h2 id="cart-dialog-title">Your basket</h2>
+      <p class="cart-empty" id="cart-empty">Your basket is empty.</p>
+      <ul class="cart-items" id="cart-items"></ul>
+      <p class="cart-dialog-total">Total: <strong id="cart-dialog-total">$0.00</strong></p>
+      <button class="cart-clear" type="button" data-clear-cart>Clear basket</button>
+      <p class="cart-demo-note">Portfolio demo — checkout is not connected.</p>
+    </dialog>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
