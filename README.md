@@ -2,6 +2,8 @@
 
 A responsive landing page for an online grocery store selling fruit, vegetables and pantry staples. Built from a PSD design with HTML, CSS and vanilla JavaScript.
 
+![Naturix home page](docs/preview.jpg)
+
 ## Features
 
 - **Product filtering.** Category buttons filter the product grids without reloading the page.
